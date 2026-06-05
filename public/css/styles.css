@@ -1,0 +1,10 @@
+body {
+    margin-top: 20%;
+    font-family: monospace;
+    background-color: whitesmoke;
+    text-align: center;
+}
+
+.inputFormLogin {
+    margin-bottom: 0.5em;
+}

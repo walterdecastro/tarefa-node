@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN - NodeJS</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <h2>Você está na LOGIN</h2>
+    <form action="/login/saveUser" method="POST">
+        <div class="inputFormLogin">
+            <input type="text" name="name" placeholder="Digite o seu nome">
+        </div>
+        <div class="inputFormLogin">
+            <input type="text" name="email" placeholder="Digite o seu email">
+        </div>
+        <div class="inputFormLogin">
+            <textarea name="message"></textarea>
+        </div>
+        <div class="inputFormLogin">
+            <input type="submit" value="Enviar">
+        </div>
+    </form>
+    <small><a href="/">voltar</a></small>
+</body>
+</html>
